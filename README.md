@@ -25,7 +25,7 @@ I build custom trading tools from your written rules, your chart or your existin
 
 > Send your rules, your chart or your current script → fixed quote in under 15 minutes.
 
-**Contact:** [GitHub](https://github.com/Fathlislam) · [MQL5]([À REMPLIR]) · [Fiverr]([À REMPLIR]) · [Contra]([À REMPLIR]) · Telegram: [À REMPLIR]
+**Contact:** [GitHub](https://github.com/Fathlislam) · Telegram: https://t.me/HananeFth
 
 ---
 
